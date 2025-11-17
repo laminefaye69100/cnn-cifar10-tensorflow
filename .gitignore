@@ -1,0 +1,82 @@
+# =============================================
+# PRO .gitignore pour projet Python / TensorFlow
+# =============================================
+
+# --- Fichiers Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Environnements virtuels ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Jupyter Notebook checkpoints ---
+.ipynb_checkpoints/
+
+# --- Fichiers TensorFlow / Keras ---
+*.keras
+*.h5
+*.pb
+*.tflite
+*.ckpt
+*.ckpt.*
+
+# --- Logs & outputs ---
+logs/
+*.log
+events.out.tfevents.*
+*/__pycache__/
+
+# --- Données ---
+data/
+datasets/
+*.npz
+*.npy
+*.csv
+*.jpg
+*.png
+
+# Garder éventuellement des images utiles pour le README
+# !assets/
+
+# --- Cache de Librairies ---
+.cache/
+.pytest_cache/
+.pip/
+pip-wheel-metadata/
+
+# --- OS files ---
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Linux
+*~
+
+# --- IDE / Editeurs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- ChromaDB / vector stores / caches ---
+chroma/
+chroma_db/
+index/
+vectordb/
+
+# --- Fichiers sensibles ---
+*.env
+*.secret
+secrets.json
+
+# --- Build / Packaging ---
+build/
+dist/
+*.egg-info/

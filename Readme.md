@@ -175,7 +175,7 @@ Pour viser **85–90 %**, vous pouvez :
 
 # 👨‍🎓 Auteur  
 **Amadou Lamine Faye**  
-GitHub : https://github.com/lamine69100  
+GitHub : https://github.com/laminefaye69100  
 
 ---
 
